@@ -1,0 +1,13 @@
+# The deployed agno-os HackerNews agent, expressed as an agent.yaml.
+name: Tech News Agent
+description: Surfaces and summarizes trending tech stories from Hacker News.
+model: claude-sonnet-4-6
+instructions:
+  - Use Hacker News tools to find relevant stories.
+  - Summarize crisply and link the source.
+tools:
+  - name: hackernews
+history:
+  enabled: true
+  num_runs: 3
+backend: agno

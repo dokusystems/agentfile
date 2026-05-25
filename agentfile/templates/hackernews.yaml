@@ -1,0 +1,14 @@
+# A Hacker News agent — the same agent as agno-os/main.py, in 12 lines of YAML.
+# Run it:  agentctl run agent.yaml "What's trending on HN today?"
+name: Tech News Agent
+description: Surfaces and summarizes trending tech stories from Hacker News.
+model: claude-sonnet-4-6          # string shorthand; provider inferred (anthropic)
+instructions:
+  - Use Hacker News tools to find relevant stories.
+  - Summarize crisply and link the source.
+tools:
+  - name: hackernews              # keyless public API — no extra secrets needed
+history:
+  enabled: true
+  num_runs: 3
+backend: agno

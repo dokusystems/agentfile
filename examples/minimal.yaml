@@ -1,0 +1,5 @@
+# The smallest useful agent: a general assistant, no tools.
+name: Assistant
+model: claude-sonnet-4-6
+instructions: You are a helpful assistant. Be concise and direct.
+backend: agno
